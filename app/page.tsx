@@ -96,7 +96,7 @@ export default function ChatPage() {
     <div className="flex flex-col h-screen bg-gradient-to-b from-sky-50 to-white">
       <ChatHeader onClear={handleClearChat} />
 
-      <div className="flex-1 overflow-y-auto px-5 py-6 space-y-4 max-w-2xl mx-auto w-full">
+      <div className="flex-1 overflow-y-auto px-4 py-6 space-y-4 max-w-2xl mx-auto w-full">
         {messages.map((msg) => (
           <MessageBubble key={msg.id} message={msg} />
         ))}
