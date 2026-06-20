@@ -30,3 +30,4 @@ export const suggestedPrompts: string[] = [
   "Feeling kinda lonely",
   "Academic pressure is getting to me",
 ];
+// adjust
